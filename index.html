@@ -1,1 +1,179 @@
-a
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Student Note</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <div>
+          <h1>Student Note</h1>
+          <p>나의 배움 기록</p>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a href="#" class="active">🏠 Home</a>
+        <a href="#">📚 Study Notes</a>
+        <a href="#">💼 Work Notes</a>
+        <a href="#">🤖 AI Notes</a>
+        <a href="#">🧩 Templates</a>
+        <a href="#">🗂 Archive</a>
+      </nav>
+
+      <div class="sidebar-card">
+        <p class="label">Today Focus</p>
+        <strong>배운 내용 3줄 정리하기</strong>
+        <span>작게 기록해도 매일 쌓이면 포트폴리오가 돼요.</span>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Notion-style Learning Dashboard</p>
+          <h2>오늘 배운 내용을<br />깔끔하게 정리하는 공간</h2>
+          <p class="hero-text">
+            공부, 업무, AI 프롬프트, 자격증 준비 내용을 한눈에 볼 수 있도록
+            카드형 노트로 정리한 개인 학습 홈페이지입니다.
+          </p>
+        </div>
+
+        <div class="hero-card">
+          <p>이번 주 기록</p>
+          <strong>12개</strong>
+          <span>최근 노트가 꾸준히 쌓이고 있어요</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title">
+          <h3>최근 정리한 노트</h3>
+          <a href="#">전체보기</a>
+        </div>
+
+        <div class="note-grid">
+          <article class="note-card">
+            <span class="tag blue">Excel</span>
+            <h4>엑셀 함수 기초 정리</h4>
+            <p>COUNT, COUNTA, COUNTIF 차이를 예시와 함께 정리</p>
+            <small>2026.07.03</small>
+          </article>
+
+          <article class="note-card">
+            <span class="tag purple">AI</span>
+            <h4>프롬프트 작성법</h4>
+            <p>역할, 조건, 출력 형식을 나누어 요청하는 방법</p>
+            <small>2026.07.02</small>
+          </article>
+
+          <article class="note-card">
+            <span class="tag green">Work</span>
+            <h4>사무 이메일 표현</h4>
+            <p>딱딱하지 않지만 예의 있는 업무용 문장 모음</p>
+            <small>2026.07.01</small>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard">
+        <div class="panel">
+          <div class="section-title">
+            <h3>카테고리</h3>
+          </div>
+
+          <div class="category-list">
+            <div class="category-item">
+              <span>📊</span>
+              <div>
+                <strong>컴활 / 엑셀</strong>
+                <p>함수, 차트, 매크로 정리</p>
+              </div>
+            </div>
+
+            <div class="category-item">
+              <span>🤖</span>
+              <div>
+                <strong>AI 프롬프트</strong>
+                <p>수업 내용과 실습 예시 기록</p>
+              </div>
+            </div>
+
+            <div class="category-item">
+              <span>💼</span>
+              <div>
+                <strong>업무 정리</strong>
+                <p>이메일, 문서 작성, 보고 방식</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="section-title">
+            <h3>학습 진행률</h3>
+          </div>
+
+          <div class="progress-box">
+            <div class="progress-info">
+              <span>HTML/CSS</span>
+              <strong>70%</strong>
+            </div>
+            <div class="progress-bar">
+              <div style="width: 70%;"></div>
+            </div>
+          </div>
+
+          <div class="progress-box">
+            <div class="progress-info">
+              <span>AI 수업 정리</span>
+              <strong>45%</strong>
+            </div>
+            <div class="progress-bar">
+              <div style="width: 45%;"></div>
+            </div>
+          </div>
+
+          <div class="progress-box">
+            <div class="progress-info">
+              <span>컴활 공부</span>
+              <strong>55%</strong>
+            </div>
+            <div class="progress-bar">
+              <div style="width: 55%;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title">
+          <h3>노트 템플릿</h3>
+        </div>
+
+        <div class="template-row">
+          <div class="template-card">
+            <strong>📝 오늘 배운 내용</strong>
+            <p>핵심 개념, 예시, 느낀 점을 3단계로 정리</p>
+          </div>
+
+          <div class="template-card">
+            <strong>✅ 시험 오답노트</strong>
+            <p>틀린 이유와 다시 풀 때 주의할 점 기록</p>
+          </div>
+
+          <div class="template-card">
+            <strong>💡 아이디어 보관함</strong>
+            <p>나중에 활용할 수 있는 생각을 짧게 저장</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
